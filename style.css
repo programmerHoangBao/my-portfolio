@@ -74,3 +74,83 @@ body{background:radial-gradient(ellipse at 12% 12%,rgba(99,178,227,.12),transpar
 .project-content>p{font-size:15px;line-height:1.75;margin-bottom:16px}
 .project-points{font-size:14px;line-height:1.7;margin-bottom:18px}
 @media(max-width:620px){.project-content>p{font-size:14px}.project-points{font-size:13px}}
+
+/* More readable type scale */
+body{font-size:18px}
+.brand{font-size:13px}
+.nav{font-size:16px}
+.eyebrow,.section-index{font-size:12px}
+.hero-description{font-size:18px}
+.button{font-size:16px}
+.hero-socials a{font-size:15px}
+.avatar-hint{font-size:12px}
+.floating-card b{font-size:15px}
+.floating-card small{font-size:13px}
+.visual-caption{font-size:11px}
+.scroll-cue{font-size:12px}
+.section-subtitle,.about-detail,.contact-copy{font-size:18px}
+.about-meta .meta-label{font-size:12px}
+.about-meta b{font-size:17px}
+.about-meta small{font-size:14px}
+.skill-card h3{font-size:18px}
+.tags span{font-size:13px}
+.project-type,.project-year{font-size:12px}
+.project-content h3{font-size:24px}
+.project-subtitle{font-size:16px}
+.project-content>p{font-size:18px;line-height:1.7}
+.project-points{font-size:16px;line-height:1.7}
+.project-bottom .tags span{font-size:12px}
+.text-link{font-size:15px}
+.metrics small{font-size:12px}
+.data-note{font-size:14px}
+.timeline-date{font-size:14px}
+.timeline-heading p{font-size:16px}
+.timeline-content ul{font-size:16px}
+.timeline-chip{font-size:11px}
+.education-gpa span{font-size:12px}
+.education-gpa b{font-size:18px}
+.contact-details{font-size:15px}
+.footer-inner{font-size:14px}
+.back-top{font-size:12px}
+.pipeline-label,.visual-foot,.classifier-title{font-size:12px}
+.pipeline span,.node{font-size:12px}
+.xray-card>span{font-size:10px}
+.class-legend{font-size:11px}
+@media(max-width:850px){.nav{font-size:15px}.project-content h3{font-size:22px}}
+@media(max-width:620px){
+  .brand{font-size:12px}
+  .nav{font-size:16px}
+  .eyebrow{font-size:11px}
+  .hero-description{font-size:18px}
+  .hero-socials a{font-size:14px}
+  .section-subtitle,.about-detail,.contact-copy{font-size:18px}
+  .tags span{font-size:12px}
+  .project-content h3{font-size:21px}
+  .project-content>p{font-size:18px}
+  .project-points{font-size:16px}
+  .project-bottom .tags span{font-size:11px}
+  .timeline-content ul{font-size:16px}
+  .contact-details{font-size:14px}
+  .footer-inner{font-size:13px}
+}
+@media(max-width:380px){.brand{font-size:11px}.project-content h3{font-size:20px}.project-content>p{font-size:17px}.project-points{font-size:15px}}
+
+/* Stronger text contrast on the light canvas */
+:root{--text:#10283d;--muted:#30485f;--dim:#40566c;--blue:#07578d;--cyan:#00666c;--accent:#145f99}
+.nav{color:#344b62}
+.hero-kicker{color:#364d63}
+.hero-socials a{color:#3d566e}
+.visual-caption,.scroll-cue{color:#40566c}
+.pipeline-label,.visual-foot,.classifier-title{color:#36546e}
+.visual-foot{color:#405970}
+.project-year,.project-subtitle{color:#455c72}
+.project-points{color:#344c63}
+.metrics small,.data-note{color:#3d5369}
+.timeline-date,.timeline-heading p,.education-gpa span{color:#3e566c}
+.contact-details,.footer-inner{color:#344b62}
+.footer-year,.back-top{color:#40576d}
+.class-legend{color:#3d566d}
+.xray-card>span{color:#365667}
+.floating-card{background:#fff;backdrop-filter:none}
+.card-top{top:-8px;right:-5px}
+@media(max-width:620px){.card-top{top:-34px;right:-3px}}
